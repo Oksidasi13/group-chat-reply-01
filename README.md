@@ -16,3 +16,5 @@ node main.ts
 ```
 
 Writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` (default `/output`).
+
+Bounty: https://make.fun/bounty/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26
